@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CBM\\source\\repos\\Reservoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\models\\roomid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\models\\roomid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\models\\reservationbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\models\\reservationbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\reservoom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\reservoom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|c:\\users\\cbm\\source\\repos\\reservoom\\reservoom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{727704ED-31F2-4674-A129-B968E4F77A6C}|Reservoom\\Reservoom.csproj|solutionrelative:reservoom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomID.cs",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\RoomID.cs",
+              "RelativeDocumentMoniker": "Reservoom\\Models\\RoomID.cs",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\RoomID.cs",
+              "RelativeToolTip": "Reservoom\\Models\\RoomID.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T20:59:33.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Reservoom\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\App.xaml.cs*",
+              "RelativeToolTip": "Reservoom\\App.xaml.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T20:37:11.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "Reservoom\\Models\\Hotel.cs",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\Hotel.cs",
+              "RelativeToolTip": "Reservoom\\Models\\Hotel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T20:27:11.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reservoom",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Reservoom.csproj",
+              "RelativeDocumentMoniker": "Reservoom\\Reservoom.csproj",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Reservoom.csproj",
+              "RelativeToolTip": "Reservoom\\Reservoom.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-25T20:08:08.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservationBook.cs",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\ReservationBook.cs",
+              "RelativeDocumentMoniker": "Reservoom\\Models\\ReservationBook.cs",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\Models\\ReservationBook.cs",
+              "RelativeToolTip": "Reservoom\\Models\\ReservationBook.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwB4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T18:05:03.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Reservoom\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\MainWindow.xaml",
+              "RelativeToolTip": "Reservoom\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-25T17:50:54.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Reservoom\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\CBM\\source\\repos\\Reservoom\\Reservoom\\MainWindow.xaml",
+              "RelativeToolTip": "Reservoom\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-25T17:39:07.115Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
