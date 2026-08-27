@@ -7,7 +7,20 @@
         mc:Ignorable="d"
         Title="Reservoom" Height="450" Width="800" FontSize="14">
     <Grid Margin="20 10" MaxWidth="600">
-        <!--<views:MakeReservationView />-->
-        <views:ReservationListingView />
+        <!--<views:ReservationListingView />-->
+        <views:ReservationListingView DataContext="{Binding CurrentViewModel}"/>
+        
+        <!--Binding from MainViewModel, which would be MakeReservationViewModel so since we set that MakeReservationViewModel instance
+        as the DataContext for the MakeReservationView, that means on the MakeReservationView, all the bindings that we have defind in it,
+        are going to point to properties on our MakeReservationViewModel, which is exactly what we expect. We have all the properties that
+        our MakeReservationView has to bind to and MakeReservationView is going to be able to access those b/c its DataContext is going to be
+        a MakeReservationViewModel-->
+        <!--<views:MakeReservationView DataContext="{Binding CurrentViewModel}" />-->
+        <!--we also have to consider that our MainWindow is trying to bind to a CurrentViewModel, so that means that DataContext 
+        for our MainWindow is going to have to be a MainViewModel b/c that is where we have CurrentViewModel defined. So we could 
+        go into MainWindow.cs and set DataContext = new MainViewModel(); but this is a bad practice b/c that means our MainWindow, which
+        is really on the View Layer is directly referencing our ViewModel Layer, so they're coupled together which exactly we don't do in MVVM
+        architecture, so instead we go in App.xaml.cs and configure all this in our application startup "OnStartUP func"-->
+        
     </Grid>
 </Window>

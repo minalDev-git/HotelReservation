@@ -1,6 +1,5 @@
 ﻿using System.Windows;
-using Reservoom.Exceptions;
-using Reservoom.Models;
+using Reservoom.ViewModels;
 
 namespace Reservoom
 {
@@ -11,31 +10,15 @@ namespace Reservoom
     {
         protected override void OnStartup(StartupEventArgs e)
         {
-            Hotel hotel = new Hotel("SingletonSean Suites");
-
-            try
+            //we can set the MainWindow of our app (which is a property on "Application" which we inherit from)
+            //This is the window "MainWindow.xaml".
+            MainWindow = new MainWindow()
             {
-                hotel.MakeReservation(new Reservation(
-                    new RoomID(1, 3),
-                    "SingletonSean",
-                    new DateTime(2000, 1, 1),
-                    new DateTime(2000, 1, 2)
-                ));
-
-                hotel.MakeReservation(new Reservation(
-                    new RoomID(1, 3),
-                    "SingletonSean",
-                    new DateTime(2000, 1, 3),
-                    new DateTime(2000, 1, 4)
-                ));
-            }
-            catch (ReservationConflictException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-
-            IEnumerable<Reservation> reservations = hotel.GetReservationsForUser("SingletonSean");
-
+                //For all of our bindings to work,we have to set the DateContext to MainViewModel
+                DataContext = new MainViewModel()//on MainWindow we will have access to properties on MainViewModel,e.g CurrentViewModel,which we would bind to
+            };
+            MainWindow.Show(); //since we are doing the startup logic here in OnStartup method, in App.xaml we need to remove StartupUri
+            // b/c it automatically displays MainWindow on startup, and we don't want that b/c we are manually doing it here.
             base.OnStartup(e);
         }
     }

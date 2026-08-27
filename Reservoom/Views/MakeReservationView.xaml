@@ -24,8 +24,10 @@
             </Grid.RowDefinitions>
 
             <TextBlock Grid.Row="0" Text="Username" />
-            <!--The text we will write, will have to bind to a property of our view model-->
-            <TextBox Grid.Row="1" Text="" Margin="0 5 0 0"/>
+            <!--We're going to have a binding for this textbox to some "username" property on our MakeReservationViewModel-->
+            <!--There was a delay so we defined a setting "UpdateSourceTrigger". we'll use this in all textboxes
+            this is going to send the value of textboxes text back up to the viewmodel everytime that we type each char into the textbox-->
+            <TextBox Grid.Row="1" Text="{Binding Username, UpdateSourceTrigger=PropertyChanged}" Margin="0 5 0 0"/>
         </Grid>
 
         <Grid Grid.Row="2" Margin="0 10 0 0">
@@ -35,6 +37,7 @@
                 <RowDefinition Height="auto"/>
             </Grid.RowDefinitions>
             
+            <!--For Floor and Room Numbers-->
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="auto" SharedSizeGroup="FirstCol" />
                 <ColumnDefinition Width="auto" SharedSizeGroup="SecondCol" />
@@ -42,11 +45,11 @@
 
             <TextBlock Grid.Row="0" Grid.Column="0" Text="Floor No." />
             <!--The text we will write, will have to bind to a property of our view model-->
-            <TextBox Grid.Row="1" Grid.Column="0" Text="" Margin="0 5 0 0"/>
+            <TextBox Grid.Row="1" Grid.Column="0" Text="{Binding FloorNumber, UpdateSourceTrigger=PropertyChanged}" Margin="0 5 0 0"/>
             
             <TextBlock Grid.Row="0" Grid.Column="1" Margin="10 0 0 0"  Text="Room No." />
             <!--The text we will write, will have to bind to a property of our view model-->
-            <TextBox Grid.Row="1" Grid.Column="1" Text="" Margin="10 5 0 0"/>
+            <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding RoomNumber,UpdateSourceTrigger=PropertyChanged}" Margin="10 5 0 0"/>
         </Grid>
 
         <Grid Grid.Row="3" Margin="0 10 0 0">
@@ -55,7 +58,8 @@
                 <RowDefinition Height="auto"/>
                 <RowDefinition Height="auto"/>
             </Grid.RowDefinitions>
-            
+
+            <!--For Start and End dates -->
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="auto" SharedSizeGroup="FirstCol" />
                 <ColumnDefinition Width="auto" SharedSizeGroup="SecondCol"/>
@@ -63,16 +67,18 @@
 
             <TextBlock Grid.Row="0" Grid.Column="0" Text="Start Date" />
             <!--The text we will write, will have to bind to a property of our view model-->
-            <DatePicker Grid.Row="1" Grid.Column="0" SelectedDate="" Margin="0 5 0 0"/>
+            <DatePicker Grid.Row="1" Grid.Column="0" SelectedDate="{Binding StartDate, UpdateSourceTrigger=PropertyChanged}" Margin="0 5 0 0"/>
             
             <TextBlock Grid.Row="0" Grid.Column="1" Margin="10 0 0 0"  Text="End Date" />
             <!--The text we will write, will have to bind to a property of our view model-->
-            <DatePicker Grid.Row="1" Grid.Column="1" SelectedDate="" Margin="10 5 0 0"/>
+            <DatePicker Grid.Row="1" Grid.Column="1" SelectedDate="{Binding EndDate, UpdateSourceTrigger=PropertyChanged}" Margin="10 5 0 0"/>
         </Grid>
-
+        
+        <!--These buttons need to notify the view model when they are clicked-->
+        <!--We can set a command on this button, and this can bind to a command on our view model-->
         <StackPanel Grid.Row="4" Margin="0 25 0 0" Orientation="Horizontal">
-            <Button Content="Submit" />
-            <Button Content="Cancel" Margin="10 0 0 0"/>
+            <Button Content="Submit" Command="{Binding SubmitCommand}" />
+            <Button Content="Cancel" Command="{Binding CancelCommand}" Margin="10 0 0 0"/>
         </StackPanel>
     </Grid>
 </UserControl>

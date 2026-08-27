@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Reservoom.Models
+﻿namespace Reservoom.Models
 {
     public class Reservation
     {
@@ -14,7 +8,7 @@ namespace Reservoom.Models
         // Read-only start/end time b/c it might conflict with another reservation in the dictionary and the ReservationBook won't be
         // able to hangle that b/c all those changes will be directly on the reservation properties.
         public RoomID RoomID { get; }
-        public string Userame { get; }
+        public string Username { get; }
         public DateTime StartTime { get; }
         public DateTime EndTime { get; } // <-- End time for reservation
         //Cal property on our reservation to represent the legth of reservation
@@ -24,7 +18,7 @@ namespace Reservoom.Models
             RoomID = roomID;
             StartTime = startTime;
             EndTime = endTime;
-            Userame = userName;
+            Username = userName;
         }
 
         internal bool Conflicts(Reservation reservation)
