@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Reservoom.Models
+﻿namespace Reservoom.Models
 {
     public class Hotel
     {
@@ -22,9 +16,9 @@ namespace Reservoom.Models
         /// </summary>
         /// <param name="userName">The name of the user</param>
         /// <returns>The reservations for the user</returns>
-        public IEnumerable<Reservation> GetReservationsForUser(string userName)
+        public IEnumerable<Reservation> GetAllReservations()
         {
-            return _reservationBook.GetReservationsForUser(userName);
+            return _reservationBook.GetAllReservations();
         }
 
         /// <summary>
@@ -32,7 +26,7 @@ namespace Reservoom.Models
         /// </summary>
         /// <param name="reservation">The incoming reservation</param>
         /// <exception cref="ReservationConflictException"></exception>
-        public void MakeReservation(Reservation reservation) 
+        public void MakeReservation(Reservation reservation)
         {
             _reservationBook.AddReservation(reservation);
         }

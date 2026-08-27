@@ -1,6 +1,4 @@
-﻿using System.Configuration;
-using System.Data;
-using System.Windows;
+﻿using System.Windows;
 using Reservoom.Exceptions;
 using Reservoom.Models;
 
@@ -27,13 +25,13 @@ namespace Reservoom
                 hotel.MakeReservation(new Reservation(
                     new RoomID(1, 3),
                     "SingletonSean",
-                    new DateTime(2000, 1, 1),
+                    new DateTime(2000, 1, 3),
                     new DateTime(2000, 1, 4)
                 ));
             }
             catch (ReservationConflictException ex)
             {
-                throw;
+                Console.WriteLine(ex.Message);
             }
 
             IEnumerable<Reservation> reservations = hotel.GetReservationsForUser("SingletonSean");

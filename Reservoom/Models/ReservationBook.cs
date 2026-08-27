@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Reservoom.Exceptions;
+﻿using Reservoom.Exceptions;
 
 namespace Reservoom.Models
 {
@@ -17,14 +12,22 @@ namespace Reservoom.Models
         {
             _reservations = new List<Reservation>();
         }
-        
-        // get reservations for a user
-        public IEnumerable<Reservation> GetReservationsForUser(string userName) 
+
+        /// <summary>
+        /// Get all reservations
+        /// </summary>
+        /// <returns>All the reservations in the reservation book</returns>
+        public IEnumerable<Reservation> GetAllReservations()
         {
-            return _reservations.Where(r => r.Userame == userName);
+            return _reservations;
         }
 
-        public void AddReservation(Reservation reservation) 
+        /// <summary>
+        /// Add a reservation to the ReservationBook
+        /// </summary>
+        /// <param name="reservation">The incoming reservation</param>
+        /// <exception cref="ReservationConflictException">Thrown if incoming reservation conflicts with existing reservation</exception>
+        public void AddReservation(Reservation reservation)
         {
             foreach (Reservation existingReservations in _reservations)
             {

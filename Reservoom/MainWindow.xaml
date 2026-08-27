@@ -5,9 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:views="clr-namespace:Reservoom.Views"
         mc:Ignorable="d"
-        Title="Reservoom" Height="450" Width="800">
-    <Grid>
-        <views:MakeReservationView />
+        Title="Reservoom" Height="450" Width="800" FontSize="14">
+    <Grid Margin="20 10" MaxWidth="600">
+        <!--<views:MakeReservationView />-->
         <views:ReservationListingView />
     </Grid>
 </Window>

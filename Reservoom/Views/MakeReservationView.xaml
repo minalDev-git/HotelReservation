@@ -6,7 +6,73 @@
              xmlns:local="clr-namespace:Reservoom.Views"
              mc:Ignorable="d" 
              d:DesignHeight="450" d:DesignWidth="800">
-    <Grid>
-        <TextBlock Text="Hello world" />
+    <Grid Grid.IsSharedSizeScope="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+        
+        <TextBlock Text="Make reservation" Style="{StaticResource Header}" Grid.Row="0"/>
+
+        <Grid Grid.Row="1" Margin="0 25 0 0" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Text="Username" />
+            <!--The text we will write, will have to bind to a property of our view model-->
+            <TextBox Grid.Row="1" Text="" Margin="0 5 0 0"/>
+        </Grid>
+
+        <Grid Grid.Row="2" Margin="0 10 0 0">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto" SharedSizeGroup="FirstCol" />
+                <ColumnDefinition Width="auto" SharedSizeGroup="SecondCol" />
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" Text="Floor No." />
+            <!--The text we will write, will have to bind to a property of our view model-->
+            <TextBox Grid.Row="1" Grid.Column="0" Text="" Margin="0 5 0 0"/>
+            
+            <TextBlock Grid.Row="0" Grid.Column="1" Margin="10 0 0 0"  Text="Room No." />
+            <!--The text we will write, will have to bind to a property of our view model-->
+            <TextBox Grid.Row="1" Grid.Column="1" Text="" Margin="10 5 0 0"/>
+        </Grid>
+
+        <Grid Grid.Row="3" Margin="0 10 0 0">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto" SharedSizeGroup="FirstCol" />
+                <ColumnDefinition Width="auto" SharedSizeGroup="SecondCol"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" Text="Start Date" />
+            <!--The text we will write, will have to bind to a property of our view model-->
+            <DatePicker Grid.Row="1" Grid.Column="0" SelectedDate="" Margin="0 5 0 0"/>
+            
+            <TextBlock Grid.Row="0" Grid.Column="1" Margin="10 0 0 0"  Text="End Date" />
+            <!--The text we will write, will have to bind to a property of our view model-->
+            <DatePicker Grid.Row="1" Grid.Column="1" SelectedDate="" Margin="10 5 0 0"/>
+        </Grid>
+
+        <StackPanel Grid.Row="4" Margin="0 25 0 0" Orientation="Horizontal">
+            <Button Content="Submit" />
+            <Button Content="Cancel" Margin="10 0 0 0"/>
+        </StackPanel>
     </Grid>
 </UserControl>
